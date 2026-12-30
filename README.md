@@ -6,6 +6,13 @@
 
 ---
 
+## Math Proofs
+
+### 🧮 [Relaxed Collatz reachability](https://github.com/michael-L-i/relaxed-collatz-analytic)
+An analytic proof, machine-checked in Lean 4, of the relaxed Collatz problem: if you may always replace x by 3x+1 and may also halve x when it is even, every positive integer has a finite path to 1, and to any target coprime to three. Includes a 7-page paper, the Lean sources and independent kernel replays. An earlier project proves the same theorem by a different method, and the ordinary Collatz conjecture remains open.
+
+---
+
 ## Projects
 
 ### 📝 [Paperdesk](https://github.com/michael-L-i/paperdesk)
